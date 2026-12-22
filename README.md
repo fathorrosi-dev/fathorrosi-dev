@@ -1,4 +1,4 @@
-# Hi, I'm Fathorrosi 👋
+# Hi, I'm Muhammad Arana Gaza 👋
 
 **Flutter / Dart Developer · Mobile Engineering**
 
@@ -12,7 +12,7 @@ I build mobile applications with Flutter and Dart, with an interest in maintaina
 
 ## Featured work
 
-### [TokenShell Riverpod](https://github.com/fathorrosi-dev/tokenshell_riverpod)
+### [TokenShell Riverpod](https://github.com/muhammadaranagaza/tokenshell_riverpod)
 
 A Flutter starter kit and educational reference using Riverpod 3, Clean Architecture, and a feature-first structure. The repository documents implementation choices, trade-offs, tests, and ongoing verification work.
 
@@ -35,9 +35,8 @@ A Flutter mobile application published on Google Play.
 
 ## Connect
 
-- **Email:** [fathorrosi-dev@proton.me](mailto:fathorrosi-dev@proton.me)
-- **LinkedIn:** [linkedin.com/in/fathorrosi-fathor-b95b213a5](https://www.linkedin.com/in/fathorrosi-fathor-b95b213a5/)
-- **Portfolio:** [fathorrosi.vercel.app](https://fathorrosi.vercel.app/)
+- **Email:** [muhammadaranagaza@gmail.com](mailto:muhammadaranagaza@gmail.com)
+- **Portfolio:** [muhammadaranagaza.vercel.app](https://muhammadaranagaza.vercel.app/)
 - **Google Play:** [Movieverse](https://play.google.com/store/apps/details?id=com.fathorrosi.movieverse)
 
 I'm interested in practical engineering conversations, thoughtful feedback, and meaningful open-source collaboration.
